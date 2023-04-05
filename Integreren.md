@@ -1,0 +1,1 @@
+Deze website heb ik online gezet met behulp van cyclic. Hier had ik wat problemen mee aangzien je maar 3 projecten in 1 keer live kan hebben staan maar ik heb er 1 offline gehaald dus dat kwam goed. Ik heb ook gewoon regelmatig code geupdate via github.
